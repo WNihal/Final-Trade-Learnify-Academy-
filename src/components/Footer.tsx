@@ -214,6 +214,26 @@ const Footer = () => {
                 </a>
               </p>
             </div>
+            <div className="flex flex-wrap justify-center gap-6 text-sm">
+              <Link
+                to="/privacy-policy"
+                className="text-gray-600 hover:text-green-600 transition-colors duration-300"
+              >
+                Privacy Policy
+              </Link>
+              <Link
+                to="/refund-policy"
+                className="text-gray-600 hover:text-green-600 transition-colors duration-300"
+              >
+                Refund Policy
+              </Link>
+              <Link
+                to="/terms-conditions"
+                className="text-gray-600 hover:text-green-600 transition-colors duration-300"
+              >
+                Terms & Conditions
+              </Link>
+            </div>
           </div>
         </div>
       </div>
